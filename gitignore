@@ -1,0 +1,11 @@
+# datasets downloaded by torchvision / the notebooks
+data/
+*.tar.gz
+input.txt
+# notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+# zip files produced by the last notebook cell
+*.zip
+.DS_Store
